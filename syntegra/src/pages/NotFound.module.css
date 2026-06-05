@@ -1,0 +1,66 @@
+.page {
+  min-height: calc(100vh - 64px);
+  background: radial-gradient(ellipse at 60% 40%, rgba(0,112,243,0.15) 0%, transparent 60%), #060a14;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 24px;
+}
+
+.inner { max-width: 480px; }
+
+.code {
+  display: block;
+  font-size: 7rem;
+  font-weight: 900;
+  line-height: 1;
+  background: linear-gradient(135deg, #0070f3, #00c6ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 20px;
+}
+
+.inner h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 14px;
+}
+
+.inner p {
+  font-size: 0.95rem;
+  color: #9ba8c5;
+  line-height: 1.7;
+  margin-bottom: 36px;
+}
+
+.btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+.btnPrimary {
+  background: linear-gradient(135deg, #0070f3, #00c6ff);
+  color: #fff;
+  border: none;
+  padding: 13px 32px;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 4px 20px rgba(0,112,243,0.35);
+}
+.btnPrimary:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,112,243,0.45); }
+
+.btnOutline {
+  background: transparent;
+  color: #fff;
+  border: 1.5px solid rgba(255,255,255,0.25);
+  padding: 13px 32px;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btnOutline:hover { border-color: #fff; background: rgba(255,255,255,0.05); }
